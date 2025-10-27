@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Casing Design Assistant",
+  "description": "An intelligent web application that assists petroleum engineers in designing well casings. Users input detailed well data, and the application leverages AI to generate optimal casing programs, analyze load cases, and provide comprehensive reports based on industry standards.",
+  "requestFramePermissions": []
+}
